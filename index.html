@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio nghệ sĩ múa Đỗ Ngọc Hoa Đăng - Ballet, múa hiện đại và biểu diễn sân khấu.">
+  <meta name="theme-color" content="#0f5132">
+  <title>Đỗ Ngọc Hoa Đăng | Dance Artist Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:ital,wght@0,500;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="page-progress" id="page-progress"></div>
+
+  <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Mở menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="profile-card">
+        <button class="avatar-frame gallery-trigger" data-index="0" aria-label="Xem ảnh đại diện">
+          <img src="avatar.jpg" alt="Đỗ Ngọc Hoa Đăng" loading="eager">
+        </button>
+        <h2 class="signature">Hoa Đăng</h2>
+        <p class="sidebar-role">Dance Artist</p>
+      </div>
+
+      <div class="sidebar-block">
+        <p class="eyebrow">LIÊN HỆ</p>
+        <a class="contact-row" href="tel:0988108723"><i class="fa-solid fa-phone"></i><span>0988 108 723</span></a>
+        <a class="contact-row" href="mailto:dongochoadang@gmail.com"><i class="fa-solid fa-envelope"></i><span>dongochoadang@gmail.com</span></a>
+        <div class="contact-row"><i class="fa-solid fa-location-dot"></i><span>TP. Hồ Chí Minh</span></div>
+      </div>
+
+      <div class="sidebar-block">
+        <p class="eyebrow">HỌC VẤN</p>
+        <h3>Trường Trung cấp Múa TP.HCM</h3>
+        <p class="muted">Chuyên ngành Nghệ thuật Múa</p>
+        <span class="mini-pill">2024 — 2028</span>
+      </div>
+
+      <div class="sidebar-block">
+        <p class="eyebrow">MỤC TIÊU</p>
+        <p class="sidebar-copy">Phát triển thành diễn viên múa chuyên nghiệp, trau dồi kỹ thuật, khả năng biểu cảm và tinh thần làm việc nghệ thuật trên sân khấu.</p>
+      </div>
+
+      <div class="sidebar-actions">
+        <a class="btn btn-primary btn-small" href="#contact"><i class="fa-solid fa-paper-plane"></i> Booking</a>
+        <button class="btn btn-ghost btn-small" id="theme-toggle"><i class="fa-solid fa-moon"></i> Giao diện</button>
+      </div>
+
+      <div class="social-icons" aria-label="Mạng xã hội">
+        <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@dang0105204" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.facebook.com/hoa.ang.778931?mibextid=wwXIfr&amp;rdid=pm94f9gi1qHUtyJo&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GzmHEhHjF%2F%3Fmibextid%3DwwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <nav class="topbar" id="topbar">
+        <a class="brand" href="#home"><i class="fa-solid fa-child-reaching"></i><span>DANCE ARTIST</span></a>
+        <div class="nav-links" id="nav-links">
+          <a href="#home" class="active">PROFILE</a>
+          <a href="#about">ABOUT</a>
+          <a href="#experience">EXPERIENCE</a>
+          <a href="#gallery">GALLERY</a>
+          <a href="#contact">CONTACT</a>
+        </div>
+      </nav>
+
+      <section class="hero section reveal" id="home">
+        <div class="hero-content">
+          <p class="hero-kicker">DANCER • PERFORMER • ARTIST</p>
+          <h1>ĐỖ NGỌC<br><span>HOA ĐĂNG</span></h1>
+          <p class="hero-role">Professional Dance Artist</p>
+          <blockquote>“Mang nghệ thuật múa đến gần hơn với cảm xúc và sân khấu chuyên nghiệp.”</blockquote>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="showreel-btn"><i class="fa-solid fa-play"></i> Watch Showreel</button>
+            <a class="btn btn-ghost" href="#gallery"><i class="fa-regular fa-images"></i> View Portfolio</a>
+          </div>
+
+          <div class="hero-meta">
+            <div><i class="fa-solid fa-cake-candles"></i><span><b>01/05/2004</b><small>Ngày sinh</small></span></div>
+            <div><i class="fa-solid fa-location-dot"></i><span><b>TP. Hồ Chí Minh</b><small>Hoạt động tại</small></span></div>
+            <div><i class="fa-solid fa-person-running"></i><span><b>Dance Artist</b><small>Chuyên môn</small></span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo"><img src="mua6.jpg" alt="Hoa Đăng biểu diễn" loading="eager"></div>
+          <div class="floating-label label-one">BALLET</div>
+          <div class="floating-label label-two">STAGE</div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="about">
+        <div class="section-heading-wrap">
+          <div><p class="eyebrow">01 — ABOUT ME</p><h2>Chuyển động là ngôn ngữ</h2></div>
+          <p class="section-lead">Tập trung vào kỹ thuật, cảm xúc và khả năng thích nghi với nhiều không gian biểu diễn.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-copy">
+            <p>Tôi là <strong>Đỗ Ngọc Hoa Đăng</strong>, theo học chuyên ngành Nghệ thuật Múa tại Trường Trung cấp Múa TP.HCM. Mục tiêu của tôi là phát triển kỹ thuật biểu diễn vững chắc, khả năng cảm thụ âm nhạc và dấu ấn cá nhân trên sân khấu.</p>
+            <p>Tôi quan tâm đến Ballet, múa hiện đại, trình diễn sân khấu và những dự án kết hợp giữa chuyển động, âm nhạc và hình ảnh.</p>
+          </article>
+          <div class="stats-grid">
+            <div class="stat-card"><strong>05</strong><span>Nhóm kỹ năng</span></div>
+            <div class="stat-card"><strong>2027</strong><span>Dự kiến tốt nghiệp</span></div>
+            <div class="stat-card"><strong>HCM</strong><span>Khu vực hoạt động</span></div>
+            <div class="stat-card"><strong>OPEN</strong><span>Collaboration</span></div>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card"><img src="mua1.png" alt="Ballet" loading="lazy"><div><h3>Ballet</h3><p>Nền tảng hình thể, kiểm soát cơ thể và kỹ thuật sân khấu.</p><span>Advanced training</span></div></article>
+          <article class="skill-card"><img src="mua2.png" alt="Múa hiện đại" loading="lazy"><div><h3>Contemporary</h3><p>Chuyển động linh hoạt, cảm xúc và khai thác không gian.</p><span>Performance</span></div></article>
+          <article class="skill-card"><img src="mua3.png" alt="Biểu diễn sân khấu" loading="lazy"><div><h3>Stage Performance</h3><p>Biểu cảm, đội hình và khả năng phối hợp trên sân khấu.</p><span>Live stage</span></div></article>
+          <article class="skill-card"><img src="mua4.png" alt="Cảm thụ âm nhạc" loading="lazy"><div><h3>Musicality</h3><p>Bám nhịp, cảm nhận cấu trúc và truyền tải tinh thần âm nhạc.</p><span>Musical sense</span></div></article>
+          <article class="skill-card"><img src="mua5.png" alt="Làm việc nhóm" loading="lazy"><div><h3>Teamwork</h3><p>Phối hợp nhóm, kỷ luật tập luyện và thích nghi với biên đạo.</p><span>Ensemble</span></div></article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="experience">
+        <div class="section-heading-wrap">
+          <div><p class="eyebrow">02 — EXPERIENCE</p><h2>Hành trình đào tạo & biểu diễn</h2></div>
+          <p class="section-lead">Khung timeline đã sẵn sàng để bổ sung các show, cuộc thi và dự án thực tế.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-year">2024<br>— 2028</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>EDUCATION</span><h3>Trường Trung cấp Múa TP.HCM</h3><p>Đào tạo chuyên ngành Nghệ thuật Múa, tập trung nền tảng kỹ thuật, hình thể và thực hành biểu diễn.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">2026+</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>PERFORMANCE</span><h3>Sẵn sàng bổ sung dự án biểu diễn</h3><p>Thêm tên chương trình, vai trò, địa điểm, biên đạo và ảnh/video của từng dự án tại đây.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">NEXT</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>GOAL</span><h3>Professional Dance Artist</h3><p>Mở rộng trải nghiệm sân khấu, show thương mại, dự án nghệ thuật và hợp tác sáng tạo.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section showreel-section reveal" id="showreel">
+        <div class="showreel-copy">
+          <p class="eyebrow">03 — SHOWREEL</p>
+          <h2>Performance Reel</h2>
+          <p>V2 đã chuẩn bị sẵn khu vực showreel. Khi có video MP4 hoặc YouTube, chỉ cần gắn đường dẫn vào nút này.</p>
+          <button class="btn btn-light" id="showreel-secondary"><i class="fa-solid fa-play"></i> Preview Portfolio Reel</button>
+        </div>
+        <div class="reel-strip" aria-hidden="true">
+          <img src="img1.jpg" alt="">
+          <img src="img3.jpg" alt="">
+          <img src="img5.jpg" alt="">
+        </div>
+      </section>
+
+      <section class="section reveal" id="gallery">
+        <div class="section-heading-wrap">
+          <div><p class="eyebrow">04 — SELECTED WORK</p><h2>Portfolio Gallery</h2></div>
+          <div class="gallery-controls">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="stage">Stage</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <button class="portfolio-item wide gallery-trigger" data-category="stage" data-index="1"><img src="img1.jpg" alt="Portfolio 01" loading="lazy"><span>Stage / 01</span></button>
+          <button class="portfolio-item tall gallery-trigger" data-category="portrait" data-index="2"><img src="img2.jpg" alt="Portfolio 02" loading="lazy"><span>Portrait / 02</span></button>
+          <button class="portfolio-item gallery-trigger" data-category="stage" data-index="3"><img src="img3.jpg" alt="Portfolio 03" loading="lazy"><span>Stage / 03</span></button>
+          <button class="portfolio-item gallery-trigger" data-category="portrait" data-index="4"><img src="img4.jpg" alt="Portfolio 04" loading="lazy"><span>Portrait / 04</span></button>
+          <button class="portfolio-item tall gallery-trigger" data-category="stage" data-index="5"><img src="img5.jpg" alt="Portfolio 05" loading="lazy"><span>Stage / 05</span></button>
+          <button class="portfolio-item gallery-trigger" data-category="portrait" data-index="6"><img src="img6.jpg" alt="Portfolio 06" loading="lazy"><span>Portrait / 06</span></button>
+          <button class="portfolio-item wide gallery-trigger" data-category="stage" data-index="7"><img src="img7.jpg" alt="Portfolio 07" loading="lazy"><span>Stage / 07</span></button>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">05 — CONTACT / BOOKING</p>
+            <h2>Let's create something on stage.</h2>
+            <p>Liên hệ cho biểu diễn, casting, collaboration hoặc dự án sáng tạo.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-action" href="mailto:dongochoadang@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>Email</small>dongochoadang@gmail.com</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a class="contact-action" href="tel:0988108723"><i class="fa-solid fa-phone"></i><span><small>Phone</small>0988 108 723</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <div class="contact-action"><i class="fa-solid fa-location-dot"></i><span><small>Location</small>TP. Hồ Chí Minh</span></div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>© <span id="year"></span> Đỗ Ngọc Hoa Đăng — Dance Artist Portfolio</p>
+        <a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+      </footer>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Ảnh trước"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="Ảnh portfolio phóng lớn">
+      <figcaption><span id="lightbox-count"></span><span id="lightbox-caption"></span></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightbox-next" aria-label="Ảnh sau"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
+  </div>
+
+  <div class="reel-modal" id="reel-modal" aria-hidden="true">
+    <div class="reel-modal-card">
+      <button class="modal-close" id="reel-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="reel-slideshow" id="reel-slideshow">
+        <img src="img1.jpg" class="active" alt="Showreel preview">
+        <img src="img3.jpg" alt="Showreel preview">
+        <img src="img5.jpg" alt="Showreel preview">
+        <div class="reel-overlay"><span><i class="fa-solid fa-play"></i> PORTFOLIO REEL PREVIEW</span></div>
+      </div>
+      <div class="reel-modal-copy">
+        <h3>Showreel placeholder</h3>
+        <p>Hiện source chưa có file video. V2 dùng slideshow ảnh làm preview và đã chuẩn bị sẵn modal để thay bằng video thật sau này.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
